@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 10-03-2026
+### DATE: 10-10-2026
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -71,7 +71,7 @@
 
 <img width="616" height="835" alt="Screenshot 2026-03-18 133417" src="https://github.com/user-attachments/assets/73abbc35-6206-4a29-9fc9-58f7d0b1ab06" />
 
-### Name: Ramya L
-### Register Number:212225040330
+### Name: ASHWANTH BALA SB
+### Register Number:212226230014
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
