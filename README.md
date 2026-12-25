@@ -1,4 +1,4 @@
-# Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
+# EX 05 - To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printer.
 ### DATE: 10-10-2026
 
 ## AIM:
